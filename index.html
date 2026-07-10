@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify - Web Player for everyone</title>
+  <link rel="icon" href="Images/favicon.png">
+  <!-- font awesome cdn eske throught we use icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <!-- google fonts se Montserrat font eske through we use fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="left-half">
+      <div class="logo"><i class="fa-brands fa-spotify"></i></div>
+      <div class="home-icon"><i class="fa-solid fa-house"></i></div>
+      <div class="search-bar">
+        <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+        <input type="text" class="input-box" placeholder="what do you want to play?">
+        <div class="browse"><i class="fa-solid fa-folder-open"></i></div>
+      </div>
+    </div>
+
+    <div class="right-half">
+      <div class="right-half-p1">
+        <p class="nav-text">Premium</p>
+        <p class="nav-text">Support</p>
+        <p class="nav-text">Download</p>
+      </div>
+      <div class="right-half-p2">
+        <div class="nav-text"><i class="fa-regular fa-circle-down"></i> Install App</div>
+        <div class="nav-text">Sign up</div>
+        <button class="login-btn">log in</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main -->
+  <div class="main">
+
+    <!-- Main-left-Part -->
+    <div class="main-left-part">
+      <div class="library">
+        <p>Your Library</p>
+        <div>+</div>
+      </div>
+
+      <div class="box-container">
+        <div class="box">
+          <h4>Create Your first playlist</h4>
+          <p>It's easy we'll help you</p>
+          <button>Create playlist</button>
+        </div>
+        <div class="box">
+          <div class="box">
+            <h4>Let's find some podcast to follow</h4>
+            <p>We'll keep you updated on new updates</p>
+            <button>Browse podcasts</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Main-right-Part -->
+    <div class="main-right-part">
+
+      <div class="music-section">
+        <h2>Popular songs</h2>
+        <div class="songs">
+
+          <div class="music-card">
+            <img src="Images/15.jpg" alt="">
+            <div class="music-play-btn"><i id="1" class="playMusic fa-solid fa-circle-play"></i> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/16.jpg" alt="">
+            <div class="music-play-btn"><i id="2" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/14.jpg" alt="">
+            <div class="music-play-btn"><i id="3" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/13.jpg" alt="">
+            <div class="music-play-btn"><i id="4" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/12.jpg" alt="">
+            <div class="music-play-btn"><i id="5" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/11.jpg" alt="">
+            <div class="music-play-btn"><i id="6" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/10.jpg" alt="">
+            <div class="music-play-btn"><i id="7" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/9.jpg" alt="">
+            <div class="music-play-btn"><i id="8" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/8.jpg" alt="">
+            <div class="music-play-btn"><i id="9" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/7.jpg" alt="">
+            <div class="music-play-btn"><i id="10" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/6.jpg" alt="">
+            <div class="music-play-btn"><i id="11" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/5.jpg" alt="">
+            <div class="music-play-btn"><i id="12" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+
+        </div>
+      </div>
+
+
+      <div class="music-section">
+        <h2>Recomended songs</h2>
+        <div class="songs">
+
+          <div class="music-card">
+            <img src="Images/17.jpg" alt="">
+            <div class="music-play-btn"><i id="13" class="playMusic fa-solid fa-circle-play"></i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/1.jpg" alt="">
+            <div class="music-play-btn"><i id="14" class="playMusic fa-solid fa-circle-play"></i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/2.jpg" alt="">
+            <div class="music-play-btn"><i id="15" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/3.jpg" alt="">
+            <div class="music-play-btn"><i id="16" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/4.jpg" alt="">
+            <div class="music-play-btn"><i id="17" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/5.jpg" alt="">
+            <div class="music-play-btn"><i id="18" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/6.jpg" alt="">
+            <div class="music-play-btn"><i id="19" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/7.jpg" alt="">
+            <div class="music-play-btn"><i id="20" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/8.jpg" alt="">
+            <div class="music-play-btn"><i id="21" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/9.jpg" alt="">
+            <div class="music-play-btn"><i id="22" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/10.jpg" alt="">
+            <div class="music-play-btn"><i id="23" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/11.jpg" alt="">
+            <div class="music-play-btn"><i id="24" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+
+        </div>
+      </div>
+
+
+      <div class="music-section">
+        <h2>Trending songs</h2>
+        <div class="songs">
+
+          <div class="music-card">
+            <img src="Images/8.jpg" alt="">
+            <div class="music-play-btn"><i id="25" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/7.jpg" alt="">
+            <div class="music-play-btn"><i id="26" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/6.jpg" alt="">
+            <div class="music-play-btn"><i id="27" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/5.jpg" alt="">
+            <div class="music-play-btn"><i id="28" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/3.jpg" alt="">
+            <div class="music-play-btn"><i id="29" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/2.jpg" alt="">
+            <div class="music-play-btn"><i id="30" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/1.jpg" alt="">
+            <div class="music-play-btn"><i id="31" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/7.jpg" alt="">
+            <div class="music-play-btn"><i id="32" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/8.jpg" alt="">
+            <div class="music-play-btn"><i id="33" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/6.jpg" alt="">
+            <div class="music-play-btn"><i id="34" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/4.jpg" alt="">
+            <div class="music-play-btn"><i id="35" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+          <div class="music-card">
+            <img src="Images/5.jpg" alt="">
+            <div class="music-play-btn"><i id="36" class="playMusic fa-solid fa-circle-play"> </i></div>
+            <div class="img-title">Guitar Song</div>
+            <div class="img-description">The best guitar music to relax your mind</div>
+          </div>
+
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+
+
+  <!-- Player -->
+  <div class="player-bar">
+    <div class="now-bar">
+      <img src="Images/15.jpg" alt="">
+      <div>
+        <div class="img-title-info">Guitar Song</div>
+        <div class="img-des-info">The best guitar music to relax your mind</div>
+      </div>
+    </div>
+    <div class="music-controller">
+      <div class="player">
+        <div><i id="shuffle" class="player-btns fa-solid fa-shuffle"></i></div>
+        <div><i id="backward" class="player-btns fa-solid fa-backward-step"></i></div>
+        <div><i id="play" class="player-btns fa-solid fa-circle-play"></i></div>
+        <div><i id="forward" class="player-btns fa-solid fa-forward-step"></i></div>
+        <div><i id="repeat" class="player-btns fa-solid fa-repeat"></i></div>
+      </div>
+
+      <div>
+        <input type="range" id="progressBar" value="0">
+      </div>
+    </div>
+    <div></div>
+  </div>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
